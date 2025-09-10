@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>استبيان ClickOne - شاركنا رأيك</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+    
+    <div class="container">
+        <!-- Logo Section -->
+        <div class="logo-container">
+            <div class="logo-wrapper">
+                <img src="./Logo/Click.jpeg" alt="ClickShop Logo" class="logo">
+                <div class="logo-text">ClickOne</div>
+            </div>
+            <div class="logo-shine"></div>
+        </div>
+
+        <div class="header">
+            <h1>استبيان ClickOne</h1>
+            <p>شاركنا رأيك وساعدنا في تحسين خدماتنا</p>
+        </div>
+
+        <form id="surveyForm" class="form-container">
+            <!-- القسم الأول: بيانات المشترك -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">1</span>
+                    بيانات المشترك
+                </h2>
+
+                <div class="form-group">
+                    <label for="fullName" class="required">الاسم الثلاثي</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registeredPhone" class="required">رقم الهاتف المسجل في التطبيق</label>
+                    <input type="tel" id="registeredPhone" name="registeredPhone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="otherPhones">هل لديك أرقام أخرى مسجلة في التطبيق؟ إذا نعم، يرجى ذكرها</label>
+                    <textarea id="otherPhones" name="otherPhones" placeholder="أدخل الأرقام الأخرى هنا..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactPhone" class="required">رقم موبايل فعال للتواصل/اتصال أو واتساب</label>
+                    <input type="tel" id="contactPhone" name="contactPhone" required>
+                </div>
+
+                <!-- حقل المحافظة الجديد -->
+                <div class="form-group">
+                    <label for="governorate" class="required">مكان السكن (المحافظة)</label>
+                    <select id="governorate" name="governorate" required>
+                        <option value="">اختر المحافظة</option>
+                        <option value="عمّان">عمّان</option>
+                        <option value="الزرقاء">الزرقاء</option>
+                        <option value="إربد">إربد</option>
+                        <option value="البلقاء">البلقاء</option>
+                        <option value="المفرق">المفرق</option>
+                        <option value="جرش">جرش</option>
+                        <option value="عجلون">عجلون</option>
+                        <option value="مادبا">مادبا</option>
+                        <option value="الكرك">الكرك</option>
+                        <option value="الطفيلة">الطفيلة</option>
+                        <option value="معان">معان</option>
+                        <option value="العقبة">العقبة</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- القسم الثاني: عادات الشراء الحالية -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">2</span>
+                    عادات الشراء الحالية
+                </h2>
+
+                <div class="form-group">
+                    <label class="required">كم يبلغ معدل إنفاقك الشهري على المونة الأساسية (مواد غذائية + منظفات)؟</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="spending1" name="monthlySpending" value="أقل من 30 دينار" required>
+                            <label for="spending1">أقل من 30 دينار</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="spending2" name="monthlySpending" value="30 – 50 دينار" required>
+                            <label for="spending2">30 – 50 دينار</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="spending3" name="monthlySpending" value="50 – 100 دينار" required>
+                            <label for="spending3">50 – 100 دينار</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="spending4" name="monthlySpending" value="أكثر من 100 دينار" required>
+                            <label for="spending4">أكثر من 100 دينار</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">من أين تشتري عادةً مونتك الشهرية؟</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="shop1" name="shopLocation" value="بقالة / مؤسسة صغيرة" required>
+                            <label for="shop1">بقالة / مؤسسة صغيرة</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="shop2" name="shopLocation" value="سوبرماركت" required>
+                            <label for="shop2">سوبرماركت</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="shop3" name="shopLocation" value="مول كبير" required>
+                            <label for="shop3">مول كبير</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="shop4" name="shopLocation" value="أونلاين (تطبيقات/متاجر إلكترونية)" required>
+                            <label for="shop4">أونلاين (تطبيقات/متاجر إلكترونية)</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم الثالث: دوافع الشراء -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">3</span>
+                    دوافع الشراء
+                </h2>
+
+                <div class="form-group">
+                    <label>ما العوامل التي تؤثر على قرارك عند شراء المنتجات؟</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="factor1" name="purchaseFactors" value="السعر">
+                            <label for="factor1">السعر</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="factor2" name="purchaseFactors" value="الجودة">
+                            <label for="factor2">الجودة</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="factor3" name="purchaseFactors" value="العلامة التجارية">
+                            <label for="factor3">العلامة التجارية</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="factor4" name="purchaseFactors" value="العروض الترويجية">
+                            <label for="factor4">العروض الترويجية</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="factor5" name="purchaseFactors" value="سهولة التوصيل">
+                            <label for="factor5">سهولة التوصيل</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="factor6" name="purchaseFactors" value="أخرى">
+                            <label for="factor6">أخرى</label>
+                        </div>
+                    </div>
+                    <input type="text" id="otherFactors" name="otherFactors" placeholder="اذكر العوامل الأخرى..." style="display:none; margin-top:10px;">
+                </div>
+
+                <div class="form-group">
+                    <label class="required">إذا كانت الأسعار نفسها (نفس سعر السوق) والتوصيل مجاني، هل تفضل الشراء عبر ClickShop بدلًا من السوق؟</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="prefer1" name="preference" value="نعم بالتأكيد" required>
+                            <label for="prefer1">نعم بالتأكيد</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="prefer2" name="preference" value="ربما" required>
+                            <label for="prefer2">ربما</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="prefer3" name="preference" value="لا" required>
+                            <label for="prefer3">لا</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">ما مدى ثقتك بتأمين مشترياتك الشهرية عبر ClickOne؟</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="trust1" name="trustLevel" value="عالية جدًا" required>
+                            <label for="trust1">عالية جدًا</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="trust2" name="trustLevel" value="متوسطة" required>
+                            <label for="trust2">متوسطة</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="trust3" name="trustLevel" value="ضعيفة" required>
+                            <label for="trust3">ضعيفة</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم الرابع: التزام ومشاركة -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">4</span>
+                    التزام ومشاركة
+                </h2>
+
+                <div class="form-group">
+                    <label class="required">إذا تم إطلاق هذا المشروع، ما مدى التزامك بالشراء الشهري من ClickShop؟</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="commit1" name="commitment" value="سألتزم دائمًا" required>
+                            <label for="commit1">سألتزم دائمًا</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="commit2" name="commitment" value="سألتزم غالبًا" required>
+                            <label for="commit2">سألتزم غالبًا</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="commit3" name="commitment" value="قد لا ألتزم" required>
+                            <label for="commit3">قد لا ألتزم</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">هل أنت مستعد لمشاركة منتجاتنا مع شبكتك (الأصدقاء/العائلة)؟</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="share1" name="shareWillingness" value="نعم" required>
+                            <label for="share1">نعم</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="share2" name="shareWillingness" value="ربما" required>
+                            <label for="share2">ربما</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="share3" name="shareWillingness" value="لا" required>
+                            <label for="share3">لا</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">كم تتوقع أن يكون عدد الأشخاص من معارفك الذين يمكن أن يشتروا المونة الشهرية عبرك؟</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="people1" name="expectedPeople" value="لا أحد" required>
+                            <label for="people1">لا أحد</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="people2" name="expectedPeople" value="1–3 أشخاص" required>
+                            <label for="people2">1–3 أشخاص</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="people3" name="expectedPeople" value="4–6 أشخاص" required>
+                            <label for="people3">4–6 أشخاص</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="people4" name="expectedPeople" value="أكثر من 6 أشخاص" required>
+                            <label for="people4">أكثر من 6 أشخاص</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">ما احتمالية أن توصي بمنتجات ClickShop لأصدقائك أو عائلتك؟</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="recommend1" name="recommendProbability" value="مرتفعة جدًا" required>
+                            <label for="recommend1">مرتفعة جدًا</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="recommend2" name="recommendProbability" value="متوسطة" required>
+                            <label for="recommend2">متوسطة</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="recommend3" name="recommendProbability" value="منخفضة" required>
+                            <label for="recommend3">منخفضة</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم الخامس: تحسينات واقتراحات -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="section-icon">5</span>
+                    تحسينات واقتراحات
+                </h2>
+
+                <div class="form-group">
+                    <label for="improvements">ما الذي يمكن أن يجعل هذه الفكرة أفضل بالنسبة لك؟</label>
+                    <textarea id="improvements" name="improvements" placeholder="شاركنا أفكارك..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="challenges">ما هي التحديات التي قد تواجهك إذا التزمت بالشراء الشهري من ClickShop؟</label>
+                    <textarea id="challenges" name="challenges" placeholder="اذكر التحديات المحتملة..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="suggestedProducts">ما هي المنتجات التي ترى أنه من المهم إضافتها ضمن المونة الشهرية؟</label>
+                                        <textarea id="suggestedProducts" name="suggestedProducts" placeholder="اقترح منتجات تود إضافتها..."></textarea>
+                </div>
+            </div>
+
+            <div class="privacy-notice">
+                <div class="privacy-icon">🔒</div>
+                <div class="privacy-content">
+                    <h3>حماية خصوصيتك أولويتنا</h3>
+                    <p>جميع البيانات والمعلومات الشخصية التي يتم تزويدنا بها (كالاسم ورقم الهاتف ووسائل الاتصال) ستُستخدم فقط لأغراض التواصل المتعلقة بالاستبيان وخدمات تطبيق ClickOne. نحن ملتزمون التزامًا تامًا بالحفاظ على سرية وخصوصية هذه المعلومات، ولن يتم مشاركتها أو إطلاع أي طرف آخر عليها بأي حال من الأحوال.</p>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">
+                <span class="spinner"></span>
+                <span class="btn-text">إرسال الاستبيان</span>
+            </button>
+        </form>
+    </div>
+
+    <!-- Success Message Modal -->
+    <div class="overlay" id="overlay"></div>
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">✓</div>
+        <h2>شكراً لك!</h2>
+        <p>تم إرسال استجابتك بنجاح</p>
+        <button class="close-btn" onclick="closeSuccessMessage()">إغلاق</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
